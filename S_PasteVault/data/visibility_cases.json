@@ -1,0 +1,50 @@
+[
+  {
+    "case": "public list, guest",
+    "visibility": "PUBLIC",
+    "author": false,
+    "expired": false,
+    "direct_link": false,
+    "expected_read": true
+  },
+  {
+    "case": "unlisted direct link, guest",
+    "visibility": "UNLISTED",
+    "author": false,
+    "expired": false,
+    "direct_link": true,
+    "expected_read": true
+  },
+  {
+    "case": "unlisted listing, guest",
+    "visibility": "UNLISTED",
+    "author": false,
+    "expired": false,
+    "direct_link": false,
+    "expected_read": false
+  },
+  {
+    "case": "private direct link, guest",
+    "visibility": "PRIVATE",
+    "author": false,
+    "expired": false,
+    "direct_link": true,
+    "expected_read": false
+  },
+  {
+    "case": "private direct link, owner",
+    "visibility": "PRIVATE",
+    "author": true,
+    "expired": false,
+    "direct_link": true,
+    "expected_read": true
+  },
+  {
+    "case": "expired public, owner",
+    "visibility": "PUBLIC",
+    "author": true,
+    "expired": true,
+    "direct_link": true,
+    "expected_read": false
+  }
+]

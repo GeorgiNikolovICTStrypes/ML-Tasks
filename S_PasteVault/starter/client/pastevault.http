@@ -1,0 +1,15 @@
+### Register an account (implemented in starter)
+POST http://127.0.0.1:8000/api/v1/auth/register
+Content-Type: application/json
+
+{"username": "sample_user", "email": "sample_user@example.test", "password": "ChangePassword123!"}
+
+### Create a paste (replace token)
+POST http://127.0.0.1:8000/api/v1/pastes
+Authorization: Token REPLACE_ME
+Content-Type: application/json
+
+{"title":"Example","content":"print('hello')","visibility":"UNLISTED","expires_at":null}
+
+### List public pastes
+GET http://127.0.0.1:8000/api/v1/pastes?page=1&page_size=20
