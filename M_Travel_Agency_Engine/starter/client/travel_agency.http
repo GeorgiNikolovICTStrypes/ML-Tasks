@@ -1,0 +1,14 @@
+### Original API (no token required)
+GET http://127.0.0.1:8080/locations
+
+### Original API: create location
+POST http://127.0.0.1:8080/locations
+Content-Type: application/json
+
+{"street":"Main Street","number":"12","city":"Plovdiv","country":"Bulgaria","imageUrl":"https://example.org/location.png"}
+
+### New algorithm endpoint
+POST http://127.0.0.1:8080/routes/optimize
+Content-Type: application/json
+
+{"startLocationId":1,"visitLocationIds":[2,3,4],"returnToStart":true}

@@ -1,0 +1,7 @@
+id,city,country,street,number,imageUrl
+1,Sofia,Bulgaria,Vitosha Blvd,1,https://example.invalid/sofia.jpg
+2,Plovdiv,Bulgaria,Main St,2,https://example.invalid/plovdiv.jpg
+3,Varna,Bulgaria,Sea Garden Ave,3,https://example.invalid/varna.jpg
+4,Burgas,Bulgaria,Port St,4,https://example.invalid/burgas.jpg
+5,Ruse,Bulgaria,Danube St,5,https://example.invalid/ruse.jpg
+6,Veliko Tarnovo,Bulgaria,Castle St,6,https://example.invalid/veliko.jpg
