@@ -6,5 +6,3 @@ __pycache__/
 .pytest_cache/
 *.joblib
 requests.http
-create_key.py
-.vscode/
